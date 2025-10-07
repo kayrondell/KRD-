@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!----------------------------------------HEAD---------------------------------------------------->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome -->
+  <!-- Font Awesome via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css"> <!--Referência CSS-->
+  <title>KRD assessoria digital</title>
+</head>
+<!-----------------------------------------END-HEAD----------------------------------------------------->
+<body>
+  <!-- Header -->
+  <header style="background-image: url('images/img/background-home.jpg');"> <!--CSS dinâmico: pode ser utilizado no html-->
+    <div class="container"><!--div=divisão para agrupar um conjunto de itens-->
+<!------------------------------------------NAV------------------------------------------------------>
+      <nav><!-- usada para criação de menus-->
+        <a href="index.html"><!--A tag <a> significa "anchor" (âncora), e é usada para criar links clicáveis. O atributo href vem de "hyperlink reference", ou seja, ele indica para onde o link vai.-->
+        <!--Ainda definir a logo --- <img src="" alt="Logo">-->
+        </a><!--Quando clicar no ícone vai atualizar a página-->
+        <ul class="ul">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a class="btn" href="contato.html">Contato</a></li><!--btn indica a criação de um botão-->
+          <div class="close-icon" onclick="closeMenu()"> <!--Quando clicar no close icon vai executar a função close menu linha 7 do main.js-->
+            <i class=" fab fa-times-circle" aria-hidden="true"></i> <!--criação do ícone X para fechar quando a tela fica mobile ou versão menu-->
+          </div>
+        </ul>
+        <div class="menu-icon" onclick="openMenu()"> <!--Criação do menu interativo(menu de barra)-->
+          <i class="fa fa-bars"></i>
+
+        </div>
+      </nav>
+<!--------------------------------------------END-NAV----------------------------------------------------->
+      <section class="banner"> <!--É uma seção do site (vai ser a maior parte, abaixo do cabeçalho nav: home, sobre, servicos)-->
+        <div class="banner-text">
+          <h1>KRD Assessoria</h1>
+          <p><strong>Tenha o apoio de uma consultoria especializada em combater golpes no âmbito digital</strong></p>
+          <a href="contato.html" class="btn">Entrar em contato</a><!--criando o botão e indo para o css-->
+        </div>
+      </section>
+    </div>
+     <!-- end container-->
+  </header>
+  <!--end header-->
+  <!-- Seção "Faça mais" -->
+  <section class="faca-mais">
+    <div class="container">
+      <div class="faca-mais-text">
+        <h3>Tenha mais segurança com a KRD</h3>
+        <p>
+  Vivemos na era digital na qual a <strong>segurança online</strong> é essencial. <br>
+Pensando nisso, nossa assessoria digital atua de forma estratégica para proteger nossos clientes contra fraudes, golpes virtuais e crimes cibernéticos.
+
+  Oferecemos um conjunto completo de soluções preventivas e corretivas, que incluem: <br>
+
+  Monitoramento de ameaças em tempo real; <br>
+
+  Análise e reforço da segurança digital de redes sociais,e-mails e plataformas online; <br>
+
+  Educação e orientação personalizada sobre os principais tipos de golpes e como evitá-los; <br>
+
+  Verificação de identidade e blindagem de perfis contra invasões; <br>
+
+  Suporte técnico e jurídico em casos de exposição, clonagem de contas ou ataques; <br>
+
+  Gestão de reputação online, removendo ou combatendo conteúdos falsos ou ofensivos. <br>
+
+Nosso objetivo é garantir tranquilidade e confiança para que você ou sua empresa cresçam no ambiente digital com segurança e credibilidade.</p>
+        <a href="contato.html" class="btn animate-btn">Entrar em contato</a>
+      </div>
+      <div class="faca-mais-img">
+        <img src="images/img/img-1.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="faca-mais">
+    <div class="container">
+      <div class="faca-mais-img">
+        <img src="images/img/img-2.png" alt="">
+      </div>
+      <div class="faca-mais-text">
+        <h3>Ter segurança digital para seu negócio nunca foi tão fácil</h3>
+        <p>Agora com nossa orientção através de um time especializado você pode ficar tranquilo contra ataques cibernéticos. Basta entrar em contato conosoco e iremos orientá-lo onde estão as vulnerabilidades do seu sistema e blindaremos sua empresa.</p>
+        <a href="contato.html" class="btn animate-btn">Entrar em contato</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="depoimentos">
+    <div class="container">
+      <h3>Nossos depoimentos</h3>
+      <p>Leia o que nossos clientes falam de nós para o mundo</p>
+      <div class="cards">
+        <!-- Card 1 -->
+        <div class="card-item">
+          <img src="images/img/Master_Fatman_Flickr.jpg" alt="Cliente 1">
+          <p class="nome-user">Marcos Almeira, Dono da TransAlmeida Transportes</p>
+          <p class="depoimento-user">
+            Antes de contratar a assessoria digital, minha transportadora já tinha caído em dois golpes: clonaram nosso WhatsApp e criaram um perfil falso oferecendo fretes em nosso nome. Isso prejudicou a imagem da empresa e causou prejuízo com clientes que acharam que era a gente.
+
+Depois que começamos a trabalhar com a equipe da assessoria, tudo mudou. Eles reforçaram nossa segurança digital, blindaram nossas redes sociais, colocaram autenticação nos sistemas e ainda passaram orientações para toda a equipe.
+
+Além disso, agora temos monitoramento 24h e suporte sempre que precisamos. Hoje posso dizer que estamos muito mais protegidos, e a confiança dos nossos clientes aumentou.
+
+Foi um investimento que valeu cada centavo.
+          </p>
+          <div class="estrelas">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-item">
+          <img src="images/img/old-man-selfie.gif" alt="Cliente 2">
+          <p class="nome-user">João Ribeiro, dono do Mercado Preço Baixo</p>
+          <p class="depoimento-user">
+            “Criaram um perfil falso no Instagram com o nome do nosso supermercado, divulgando promoções inexistentes. Clientes foram enganados e até boletos falsos foram emitidos em nosso nome. Fomos direto na delegacia, mas sentimos dificuldade em saber como agir corretamente.
+
+Foi aí que a assessoria digital entrou com tudo: juntaram provas, orientaram a gente a registrar o boletim de ocorrência do jeito certo, e deram todo o suporte técnico e jurídico. Eles fizeram contato com o setor de crimes virtuais, ajudaram no bloqueio do perfil falso e acompanharam o caso até a retirada do conteúdo pela justiça.
+
+Sem essa orientação, talvez a gente nem tivesse conseguido resolver. Hoje, além da segurança nas redes, sabemos exatamente o que fazer caso algo assim volte a acontecer.”
+          </p>
+          <div class="estrelas">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+          </div>
+        </div>
+         <!-- Card 3 -->
+        <div class="card-item">
+          <img src="images/img/beautiful.jpg" alt="Cliente 3">
+          <p class="nome-user">Isabela Montezzano, proprietária do Espaço Isa Beauty</p>
+          <p class="depoimento-user">
+            “Meu salão sempre teve bastante movimento nas redes sociais, mas um dia começaram a usar fotos das nossas clientes e dos nossos serviços em outro perfil, como se fosse outro salão. Além disso, começaram a surgir comentários maldosos e até tentativas de invadir nosso sistema de agendamentos.
+
+Foi desesperador no começo, porque nossa imagem estava sendo usada sem autorização. A assessoria digital entrou em ação rapidamente: identificou os perfis que estavam copiando nosso conteúdo, emitiu notificações formais, e orientou a gente sobre nossos direitos de imagem.
+
+Também revisaram a segurança do nosso site de agendamento, colocaram autenticação e monitoramento, e nos ensinaram a lidar com mensagens maliciosas sem prejudicar a reputação do salão.
+
+Hoje, além de protegida, me sinto mais preparada para lidar com o ambiente digital. Foi um alívio ter uma equipe ao nosso lado.”
+          </p>
+          <div class="estrelas">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+          </div>
+        </div>
+        <!--end card item 3-->
+      </div>
+    </div>
+  </section>
+  <!--end depoimentos-->
+  <!--clientes-->
+  <section class="clientes">
+    <div class="container">
+      <h3>Nossos Clientes</h3>
+      <p>Prestamos serviçoes para todo tipo de empresa ou 
+        projeto. Olhe alguns dos nossos clientes
+      </p>
+      <div>
+        <img src="images/img/apple.png" alt="">
+        <img src="images/img/microsoft.png" alt="">
+        <img src="images/img/slack.png" alt="">
+        <img src="images/img/google.png" alt="">
+      </div>
+    </div>
+  </section>
+  <!--end clientes-->
+  <!-- Seção "Faça mais" -->
+  <section class="faca-mais">
+    <!--container-->
+    <div class="container">
+      <div class="faca-mais-text">
+        <h3>website, redes sociais e sistemas seguros</h3>
+        <p>Nós trabalhamos com tecnologias atualizadas, rápidas e as mais seguras do mercado.
+          Fazemos backup e manutenção de suas ferramentas digitais a fim de evitar prejuízo do seu negócio.
+        </p>
+        <a href="contato.html" class="btn animate-btn">Entrar em contato</a>
+      </div>
+      <div class="faca-mais-img">
+        <img src="images/img/security.png" alt="">
+      </div>
+    </div>
+  <!--end container-->
+  </section>
+  <!-- end faca mais-->
+  <!---------------------------------FOOTER---------------------------------------------------------------->
+  <footer class="footer">
+    <div class="container">
+      <div class="links">
+        <a href="#"><i class="fab fa-facebook"></i></a> <!--#não me leva para link nenhum-->
+        <a href="#"><i class="fab fa-instagram"></i></a>
+         <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+</div>
+      <p>Desenvolvido por Kayron</p>
+    </div>
+  </footer>
+  <!------------------------------END-FOOTER--------------------------------------------------------------->
+  <script src="main.js"></script>
+</body>
+
+</html>
